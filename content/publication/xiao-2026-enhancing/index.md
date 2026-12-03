@@ -10,6 +10,9 @@ date: '2026-06-18'
 publishDate: '2026-12-03T09:53:15.027256Z'
 publication_types:
 - article-journal
+projects:
+- tosbi-2025
+- aim-net-2025
 publication: '*Knowledge-Based Systems*'
 doi: https://doi.org/10.1016/j.knosys.2026.116500
 abstract: The advent of graph convolutional network (GCN)-based multi-view learning

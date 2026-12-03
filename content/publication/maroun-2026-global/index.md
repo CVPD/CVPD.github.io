@@ -9,6 +9,9 @@ date: '2026-06-29'
 publishDate: '2026-12-03T09:53:14.975565Z'
 publication_types:
 - article-journal
+projects:
+- tosbi-2025
+- aim-net-2025
 publication: '*Cognitive Computation*'
 doi: https://doi.org/10.1007/s12559-026-10605-7
 abstract: Estimating a person's age from a single facial image remains challenging

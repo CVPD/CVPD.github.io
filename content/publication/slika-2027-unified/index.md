@@ -10,6 +10,9 @@ date: '2027-01-01'
 publishDate: '2026-12-03T09:53:14.969653Z'
 publication_types:
 - article-journal
+projects:
+- aim-net-2025
+- tosbi-2025
 publication: '*Biomedical Signal Processing and Control*'
 doi: https://doi.org/10.1016/j.bspc.2026.111379
 abstract: 'Background and Objective: Pulmonary infections constitute a major health

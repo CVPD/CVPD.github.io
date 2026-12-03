@@ -9,6 +9,9 @@ date: '2026-08-17'
 publishDate: '2026-12-03T09:53:15.021506Z'
 publication_types:
 - article-journal
+projects:
+- tosbi-2025
+- aim-net-2025
 publication: '*Engineering Applications of Artificial Intelligence*'
 doi: https://doi.org/10.1016/j.engappai.2026.115967
 abstract: 'Supervised contrastive learning has become a key technique in artificial

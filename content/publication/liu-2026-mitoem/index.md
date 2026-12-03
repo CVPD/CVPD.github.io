@@ -15,6 +15,8 @@ date: '2026-11-19'
 publishDate: '2026-12-03T09:53:14.962182Z'
 publication_types:
 - article-journal
+projects:
+- tosbi-2025
 publication: '*Scientific Data*'
 doi: https://doi.org/10.1038/s41597-026-07731-0
 abstract: We present MitoEM 2.0, a difficulty-aware extension of the original MitoEM

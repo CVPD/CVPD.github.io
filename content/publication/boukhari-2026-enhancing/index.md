@@ -8,6 +8,8 @@ date: '2026-05-02'
 publishDate: '2026-12-03T09:53:14.981117Z'
 publication_types:
 - article-journal
+projects:
+- tosbi-2025
 publication: '*Cognitive Computation*'
 doi: https://doi.org/10.1007/s12559-026-10582-x
 abstract: "Facial Beauty Prediction (FBP) is a long-standing and inherently challenging
