@@ -1,54 +1,393 @@
-@InProceedings{iglesias2027explainable,
-author="Aitor Iglesias
-and Ruben Naranjo
-and Nerea Aranjuelo
-and Ignacio Arganda-Carreras
-and Marcos Nieto",
-editor="Sintorn, Ida-Maria
-and Pal, Umapada
-and Lu, Shijian",
-title="Explainable Artificial Intelligence (XAI) for Point Cloud Perception inAutonomous Driving: A Survey",
-booktitle="Pattern Recognition. ICPR 2026 International Workshops",
-year="2027",
-publisher="Springer Nature Switzerland",
-address="Cham",
-pages="494--508",
-abstract="This survey provides the first comprehensive review of Explainable Artificial Intelligence (XAI) methods applied to point cloud-based perception in autonomous driving. Although Deep Learning has significantly advanced 3D perception tasks such as object detection and semantic segmentation, the opacity of these models is a challenges for safety-critical systems. To address this, the paper examines existing XAI for point cloud approaches and categorizes them based on a previously defined XAI-specific taxonomy. The review highlights the challenges and limitations of the current state of the art, which includes the lack of standardized evaluation metrics and the limited number of XAI methods tailored specifically to point cloud data in the field of autonomous driving. In this work, we also outline future research directions, emphasizing the need for point cloud--native XAI techniques, stronger validation frameworks, and the integration of emerging vision-language models to enhance explainability and reliability in autonomous driving.",
-isbn="978-3-032-39388-3",
-doi="10.1007/978-3-032-39388-3_35",
-url="https://link.springer.com/chapter/10.1007/978-3-032-39388-3_35",
-keywords="Explainable AI, Artificial intelligence, Survey, Point cloud, Computer Vision,Autonomous Driving",
+@article{liu2026mitoem,
+  title={MitoEM 2.0: A benchmark for challenging 3D mitochondria instance segmentation from EM images},
+  author={Penga Liu and Boyu Shen and Liyuan Liu and Qiong Wang and Shulin Zhang and Abhishek Bhardwaj and Ignacio Arganda-Carreras and Kedar Narayan and Donglai Wei},
+  journal={Scientific Data},
+  volume={13},
+  number={1},
+  pages={1647},
+  year={2026},
+  date={2026-11-19},
+  publisher={Nature Publishing Group UK, London},
+  abstract={We present MitoEM 2.0, a difficulty-aware extension of the original MitoEM benchmark for training and evaluating three-dimensional (3D) mitochondria instance segmentation in volume electron microscopy. The collection assembles multiscale vEM datasets (FIB-SEM, SBF-SEM, ssSEM) spanning diverse tissues and species, with expert-verified instance labels emphasizing biologically difficult scenarios, including dense mitochondrial packing, hyperfused networks, and thin filamentous connections with ambiguous boundaries. All releases include native-resolution volumes and standardized processed versions, per-volume metadata (voxel size, modality, tissue, splits), and official train/validation/test partitions to enable reproducible benchmarking. Annotations follow a consistent protocol with quality checks and instance reindexing. Data are provided in NIfTI with nnU-Net-compatible layout and OME-Zarr for cloud-aware workflows, alongside machine-readable split files and checksums. Baseline scripts support common training pipelines and size-stratified evaluation. By consolidating challenging volumes and harmonized labels, MitoEM 2.0 facilitates robust model development and fair comparison across methods while supporting reuse in bioimage analysis, algorithm benchmarking, and teaching.},
+  url={https://www.nature.com/articles/s41597-026-07731-0},
+  doi={https://doi.org/10.1038/s41597-026-07731-0}
 }
 
-@INPROCEEDINGS{ali2026from,
-  author={Mohamad Abou Ali and Fadi Dornaika and Ignacio Arganda-Carreras and Hussein Ali and Abdallah Kassem},
-  booktitle={2026 IEEE 5th International Multidisciplinary Conference on Engineering Technology (IMCET)}, 
-  title={From Binary to Multi-Class: Benchmarking AutoGluon Against Classical Machine Learning for Diabetes Prediction and the Rise of Agentic Clinical AI}, 
+@article{slika2027unified,
+title = {Unified Transformer with cross-attention and conditional TransMix for lung infection severity assessment from CT and X-ray},
+journal = {Biomedical Signal Processing and Control},
+volume = {129},
+pages = {111379},
+year = {2027},
+date = {2027-01-01},
+issn = {1746-8094},
+doi = {https://doi.org/10.1016/j.bspc.2026.111379},
+url = {https://www.sciencedirect.com/science/article/pii/S1746809426019373},
+author = {Bouthaina Slika and Fadi Dornaika and Fares Bougourzi and Karim Hammoudi},
+keywords = {Lung infection severity, Medical imaging, Transformer, Attention mechanism, Data augmentation, Chest X-ray, CT scans},
+abstract = {Background and Objective:
+Pulmonary infections constitute a major health concern due to their potential for rapid progression, especially during pandemics. Accurate severity assessment from medical imaging using artificial intelligence is crucial for supporting timely clinical decision-making and improving patient outcomes. In this study, we propose a novel framework for lung infection severity evaluation, applicable to both chest Computed Tomography and X-ray images.
+Methods:
+The proposed framework introduces two key contributions: (i) a Transformer-based architecture that leverages parallel encoders, a cross-gated attention mechanism, and a feature aggregation module to effectively capture multi-scale representations; and (ii) Conditional Online Transformer-based Mixup, a dedicated data augmentation strategy that addresses class imbalance by generating mixed-score image patches during training. The proposed framework was evaluated on two publicly available datasets: the RALO benchmark dataset and the Per-COVID-19 benchmark challenge dataset for COVID-19 infection percentage estimation, which provides expert-annotated severity scores under a standardized evaluation protocol.
+Results:
+The proposed method achieved state-of-the-art performance on the RALO CXR dataset, obtaining MAE values of 0.362 and 0.337, and PC of 0.971 and 0.945 for geographic extent and lung opacity severity scores, respectively. On the Per-COVID-19 CT dataset, the proposed framework achieved a MAE of 4.45 and a PC of 0.809, demonstrating strong generalization across different imaging modalities. These results highlight the effectiveness of combining advanced augmentation techniques with gated attention mechanisms in improving the robustness and accuracy of lung infection severity assessment.
+Conclusions:
+The proposed framework offers a reliable and adaptable tool for clinical diagnosis, disease monitoring, and personalized treatment planning. The source code is publicly available to support reproducibility and further research. The source code is available at: https://github.com/bouthainas/QCross-Att-PVT.}
+}
+
+@article{maroun2026global,
+  title={A Global-Context Vision Transformer for Facial Age Estimation},
+  author={Gaby Maroun and Salah Eddine Bekhouche and Jinan Charafeddine and Fadi Dornaika},
+  journal={Cognitive Computation},
+  volume={18},
+  number={1},
+  pages={72},
   year={2026},
-  volume={},
-  number={},
-  pages={36-41},
-  abstract={The integration of automated machine learning (AutoML) into clinical workflows promises to democratize advanced predictive analytics, yet rigorous benchmarks against state-of-the-art (SOTA) classical machine learning pipelines remain limited. This study presents a comprehensive evaluation of AutoGluon against classically engineered ML approaches meticulously engineered for the prediction of diabetes risk, a global health priority that affects more than 537 million adults around the world. We conduct two complementary experiments: (1) binary diabetes classification on a 100,000-sample data set, and (2) a novel three-class risk stratification framework (Normal, Pre-Diabetes, Diabetes) aligned with American Diabetes Association (ADA) 2025 guidelines, establishing a new benchmark for pre-diabetes detection. Results demonstrate that AutoML achieves performance parity with classical SOTA models (AUC: 0.9790 vs. 0.9791) while reducing the development effort by 93% and substantially lowering the requirements of expert intervention. A discordance analysis reveals that rare model disagreements are concentrated in clinically ambiguous borderline cases, reflecting areas of inherent diagnostic uncertainty rather than model failure. Beyond benchmarking, we conceptualize AutoML as the computational core of Agentic Clinical AI Systems—autonomous, adaptive architectures capable of continuous learning, explainability, and real-world clinical deployment. Collectively, these findings support AutoML-powered agentic systems as a scalable and practical pathway for high-quality diabetes prediction across diverse healthcare settings.},
-  keywords={Feedback,Circuits,Computer networks,Internet,Radio frequency,Storage area networks,Protocols,Communication systems,HTTP,Radio communication,Diabetes Prediction,AutoML,Automated Machine Learning,Classical Machine Learning,Agentic AI,Clinical Decision Support,Risk Stratification,Pre-diabetes Detection,ADA Guidelines,Benchmark Study},
-  doi={10.1109/IMCET69180.2026.11503779},
-  url={https://ieeexplore.ieee.org/abstract/document/11503779},
-  ISSN={},
-  month={April},
-  }
+  publisher={Springer},
+  abstract={Estimating a person's age from a single facial image remains challenging because ageing cues are subtle, non-linear, and easily confounded by identity, pose, illumination, and demographic factors. In this work, we investigate the suitability of the Global Context Vision Transformer (GC-ViT), originally introduced for general vision tasks, as a pure transformer backbone for facial age estimation. We extend GC-ViT to scalar age regression through a lightweight MLP head and a task-specific training strategy, with the emphasis placed on a targeted reformulation of the architecture for facial age estimation and on its comprehensive empirical validation in this setting. GC-ViT is well suited to age estimation because it combines short-range window self-attention with long-range global attention, enabling a single hierarchical transformer to capture both fine texture cues (e.g., wrinkles) and global facial proportions. To improve robustness under limited data, we introduce an age-aware region replacement augmentation that replaces semantically defined facial regions with age-proximal donor content, or with self-flipped target content, and blends them using a feathered mask together with area-proportional soft label interpolation in donor mode. Training uses an ablation-validated composite regression loss (MAE with a secondary stabilising term, MSE or SmoothL1 depending on the dataset). We evaluate on MORPH II, IMDB-Clean, AFAD, and UTKFace, reporting MAE together with Pearson correlation and cumulative scores (CS@5/CS@10). Our GC-ViT achieves an MAE of 2.41 on MORPH II, 3.11 on AFAD, and 4.26 on UTKFace (the latter two obtained by fine-tuning from IMDB-Clean pretraining), while also being assessed under zero-shot cross-dataset transfer to quantify domain shift and out-of-domain generalization. Overall, the results show that an adapted local-global attention transformer, trained with targeted augmentation and a stable regression objective, can serve as a strong transformer-based baseline for facial age estimation without auxiliary CNN branches or test-time post-processing.},
+  url={https://link.springer.com/article/10.1007/s12559-026-10605-7},
+  doi={https://doi.org/10.1007/s12559-026-10605-7},
+  date={2026-06-29}
+}
 
-@INPROCEEDINGS{ali2026automl,
-  author={Mohamad Abou Ali and Fadi Dornaika and Ignacio Arganda-Carreras and Hussein Ali and Abdallah Kassem},
-  booktitle={2026 IEEE 5th International Multidisciplinary Conference on Engineering Technology (IMCET)}, 
-  title={AutoML vs Classical Machine Learning: A Comparative Analysis Using Diabetes Prediction as a Case Study}, 
+@article{boukhari2026enhancing,
+  title={Enhancing Facial Beauty Prediction with a Cross-Attention Vision Transformer and Attention-Guided Augmentation},
+  author={Djamel Eddine Boukhari and Fadi Dornaika},
+  journal={Cognitive Computation},
+  volume={18},
+  number={1},
+  pages={41},
   year={2026},
-  volume={},
-  number={},
-  pages={30-35},
-  abstract={Automated machine learning (AutoML) is transforming how predictive models are developed, yet its real-world performance compared to expert-engineered pipelines remains underexplored. This study systematically evaluates AutoGluon AutoML against classical machine learning using diabetes prediction as a representative clinical case. Across binary (100,000 Kaggle samples) and 3-class ADA 2025 experiments, AutoML matched expert pipelines in predictive accuracy (AUC0.9790 vs 0.9791) while reducing development effort by 93%, requiring minimal technical expertise. Statistical analysis confirms no significant performance difference. Beyond efficiency gains, AutoML's automated pipeline construction demonstrates potential for integration into emerging Agentic AI systems. These findings position AutoML as a practical, scalable, and democratizing tool for clinical decision support and broader data science applications, highlighting both immediate utility and future avenues for autonomous, high-impact predictive modeling.},
-  keywords={Radio broadcasting,Frequency modulation,Internet,Computer networks,Communication systems,Storage area networks,Protocols,Modulation,HTTP,Radio broadcasting,AutoML,Classical Machine Learning,Diabetes Prediction,Agentic AI,Automated Feature Engineering,Model Selection,Hyperparameter Optimization,Clinical Decision Support},
-  doi={10.1109/IMCET69180.2026.11503719},
-  url={https://ieeexplore.ieee.org/abstract/document/11503719},
-  ISSN={},
-  month={April},}
+  publisher={Springer},
+  url={https://link.springer.com/article/10.1007/s12559-026-10582-x},
+  doi={https://doi.org/10.1007/s12559-026-10582-x},
+  date={2026-05-02},
+  abstract={Facial Beauty Prediction (FBP) is a long-standing and inherently challenging task in computer vision, primarily due to the subjective and multifaceted nature of human aesthetic judgment. Perceived facial beauty is influenced by a combination of global facial harmony, local feature attractiveness, and cultural or individual biases—factors that are often difficult to quantify or model explicitly. While deep learning has significantly advanced the field, existing approaches frequently rely on convolutional backbones that emphasize local texture details but fail to capture the subtle, holistic relationships among facial components that define aesthetic perception. To address these limitations, we introduce TransFBP, a novel Vision Transformer (ViT)-based framework specifically designed for interpretable and human-aligned facial beauty assessment. The proposed model incorporates two major innovations. First, we develop a Cross-Attention Head that acts as a dynamic filter, enabling the network to automatically focus on the most visually meaningful facial areas—such as the eyes, lips, and overall symmetry—while suppressing irrelevant background information. This design enables the model to focus adaptively on semantically meaningful areas—such as the eyes, lips, and overall facial symmetry—thereby offering interpretable insights into what drives the aesthetic predictions. Second, to mitigate overfitting and enhance generalization, we propose Attention-Guided TransMix, a two-stage semantic data augmentation strategy. In the first stage, the method generates challenging hybrid samples by conditionally mixing images from opposite ends of the beauty score distribution, encouraging the model to learn discriminative features across a wide aesthetic spectrum. In the second stage, the model's own attention maps are leveraged to generate a semantically grounded supervisory score for each mixed image, ensuring that the augmented samples remain perceptually meaningful and score-consistent. We comprehensively evaluate TransFBP on the FBP5500 dataset, where our method achieves a state-of-the-art Pearson Correlation Coefficient (PCC) of 0.9291, surpassing existing approaches. The strong empirical results validate the effectiveness of our cross-attention mechanism and attention-guided augmentation strategy. Moreover, the interpretability of our attention maps provides valuable transparency into the model's decision process, paving the way for more explainable, reliable, and ethically aligned AI systems in aesthetic perception tasks. The code will be available at https://github.com/DjameleddineBoukhari/transFBPWe introduced TransFBP, a novel Transformer-based framework that advances both the performance and interpretability of facial beauty prediction. The proposed approach is characterized by two key innovations: a Cross-Attention Head, which enables the model to dynamically integrate the most salient and contextually relevant facial features, and an Attention-Guided TransMix augmentation strategy, which enhances regularization by generating semantically consistent and challenging training samples.}
+}
 
+@article{al2026dinov3,
+  title={DINOv3-SAM: Fusing Semantic and Anatomical Foundation Models for Robust Medical Image Classification},
+  author={Saeed Al Gharib and Fadi Dornaika and Jinan Charafeddine and Samir Haddad},
+  journal={Journal of Imaging Informatics in Medicine},
+  pages={1--20},
+  year={2026},
+  date={2026-11-02},
+  publisher={Springer},
+  abstract={Robust medical image classification remains a persistent challenge due to heterogeneous acquisition protocols, label noise, and subtle inter-class variability. In chest radiography, these difficulties are compounded by shortcut learning from non-anatomical artifacts and projection variability, which severely undermine generalization. To address these limitations, we propose DINOv3-SAM, a dual-encoder framework that synergistically integrates complementary visual representations. The architecture combines a self-supervised DINOv3 vision transformer, which captures global semantic context, with the Segment Anything Model (SAM) image encoder, which provides anatomy-aware spatial features. The two feature streams are spatially aligned and adaptively refined through a Convolutional Block Attention Module (CBAM), which emphasizes informative channels and diagnostically relevant regions prior to classification. Notably, only the final DINOv3 layers are fine-tuned while SAM remains frozen, yielding a computationally efficient framework with only 5.3 million trainable parameters. We evaluate DINOv3-SAM across five public datasets spanning diverse modalities and diagnostic tasks: pediatric pneumonia classification, cardiomegaly detection, large-scale RSNA pneumonia detection, COVID-19 radiography, and dermatological lesion classification. A unified stratified train/validation/test protocol ensures consistent and fair evaluation across both binary and multi-class settings. Each configuration was trained three times with different random seeds, and comprehensive comparisons against reproduced CNN baselines and published state-of-the-art methods, supported by statistical significance testing, demonstrate improvements across most datasets and metrics. The proposed framework achieves a mean accuracy of 94.94% (±3.06) on pediatric pneumonia, 97.24% (±0.77) accuracy (AUC 0.998 ±0.001) on COVID-19 radiography, and a mean AUC of 0.8705 (±0.0445) on the challenging RSNA benchmark. These results underscore the efficacy of fusing self-supervised semantic representations with segmentation-informed anatomical cues to enhance robustness against dataset bias, acquisition variability, and cross-domain shifts. The proposed approach offers a reliable foundation for multi-dataset and multi-modality medical image classification in research-oriented decision-support systems.},
+  url={https://doi.org/10.1007/s10278-026-02405-0},
+  doi={10.1007/s10278-026-02405-0}
+}
 
+@article{dornaika2026sigmoid,
+  title={Sigmoid-based supervised contrastive learning with von Mises–Fisher similarity and memory banks for visual recognition},
+  author={Fadi Dornaika and Bin Wang and Denis Hamad and Vinh Truong Hoang},
+  journal={Neural Computing and Applications},
+  volume={38},
+  number={21},
+  pages={862},
+  year={2026},
+  date={2026-11-02},
+  publisher={Springer},
+  issn={0941-0643},
+  doi={https://doi.org/10.1007/s00521-026-12616-9},
+  url={https://doi.org/10.1007/s00521-026-12616-9},
+  keywords={Supervised contrastive learning, Memory bank, Fine-grained image classification, Angular sensitivity, Von Mises-Fisher similarity, Feature drift, Training efficiency},
+  abstract={Fine-grained image classification is challenging due to subtle inter-class differences and large intra-class variations. Recent sigmoid-based supervised contrastive methods such as SCS-SupCon mitigate negative-sample dilution through adaptive pairwise decision boundaries, but remain limited by the weak angular sensitivity of cosine similarity, batch-limited negative sampling, and unstable decision boundaries. We propose MM-SupCon, which augments the sigmoid-based pairwise contrastive framework with (i) von Mises–Fisher (vMF) similarity with an adjustable concentration parameter κ, and (ii) a FIFO Memory Bank of historical embeddings that enriches the pairwise reference pool. A gradient analysis shows that vMF similarity amplifies gradients by a factor approaching 1+2κ in the small-angle regime critical for fine-grained discrimination, and a feature-drift bound explains why a short memory (K ≤ 3) remains well aligned under cosine annealing. Across five primary benchmarks and one supplementary small-data setting, with diverse CNN and Transformer backbones including DINO-v3 distilled encoders, MM-SupCon consistently outperforms SCS-SupCon and closely related supervised contrastive baselines, with multi-seed variance estimates and corrected significance tests supporting the gains. Boundary-stability and feature-staleness measurements, together with a new style linear-probe metric, verify the underlying mechanisms and the improved common/style disentanglement. Moreover, by replacing multi-view augmentation with single-view encoding and Memory Bank compensation, MM-SupCon reduces training time by approximately 2× compared to multi-view baselines while achieving superior accuracy.}
+}
+
+@article{abou2026cetwaip,
+  title={From static pages to symbiotic intelligence: The CET-WAIP framework for understanding AI–Web coevolution},
+  author={Mohamad Abou Ali and Fadi Dornaika},
+  journal={Big Data and Cognitive Computing},
+  volume={10},
+  number={7},
+  pages={235},
+  year={2026},
+  date={2026-07-12},
+  publisher={MDPI},
+  issn={2504-2289},
+  doi={https://doi.org/10.3390/bdcc10070235},
+  url={https://doi.org/10.3390/bdcc10070235},
+  keywords={Web 4.0, Agentic AI, Autonomous AI agents, Generative AI, Web 3.0, Human-AI collaboration, AI governance, User agency},
+  abstract={The convergence of the World Wide Web and artificial intelligence (AI) has fundamentally reconfigured digital ecosystems. Yet conventional generational models—Web 1.0 through 4.0—remain inadequate for capturing the recursive, mutually constitutive dynamics that characterize this coevolution. The historical trajectory of the Web reveals a progressive expansion of human agency: Web 1.0 afforded read access; Web 2.0 enabled user-generated content; Web 3.0 introduced digital ownership. Artificial intelligence has followed a parallel arc. Early generative systems, such as ChatGPT, demonstrated read capabilities—conditional upon human authorization. Subsequent code-generation agents, including Codex and Claude Code, extended this to write capabilities—also contingent upon human approval, initiation, and financial compensation. Web 4.0, however, constitutes a qualitative rupture: AI agents now read, write, own, earn, and transact autonomously, without requiring human oversight. Such automatons operate on their own behalf or on the behalf of a creator who may be human, another agent, or entirely absent. In the Web 4.0 paradigm, the end user is no longer human—it is AI itself. This review addresses the analytical inadequacy of existing models by introducing the CET-WAIP framework (CoEvolutionary Tiers of Web and AI Paradigms), a novel classificatory framework that models AI–Web coevolution across seven intelligence tiers spanning infrastructural complexity, cognitive capabilities, and governance dimensions. Grounded in an integrative literature review with PRISMA-informed reporting, the framework aligns key AI paradigms—from rule-based systems to agentic AI—with corresponding transformations in Web architecture, revealing how intelligence scaling reshapes user agency, data structures, and ethical oversight. To demonstrate its analytical utility, we conduct a multi-tiered analysis of ChatGPT and compare it with open-source agentic systems (AutoGPT, LangChain, Sora), showing how architectural dissonance between cognitive capabilities and infrastructure is systematically diagnosable. The findings highlight the limitations of linear Web evolution frameworks and underscore the need for intelligence-centric approaches that integrate technological, cognitive, and governance dimensions. We conclude by outlining a research agenda for hybrid intelligence, adaptive governance, and equitable human–AI collaboration in ecosystems where both human and non-human agents participate as first-class actors.}
+}
+
+@article{moujahid2026modern,
+  title={Modern computer vision from CNNs to foundation models: a unified framework for representation learning},
+  author={Abdelmalik Moujahid and Fadi Dornaika and Salah Eddine Mechkouri and Jesus Cigales Canga},
+  journal={Artificial Intelligence Review},
+  year={2026},
+  date={2026-11-05},
+  publisher={Springer},
+  issn={0269-2821},
+  doi={https://doi.org/10.1007/s10462-026-11735-y},
+  url={https://doi.org/10.1007/s10462-026-11735-y},
+  keywords={Representation learning, Computer vision architectures, Convolutional neural networks, Vision transformers, State-space models, Multimodal foundation models, Generative models, Self-supervised learning},
+  abstract={Modern computer vision is increasingly driven by the search for representations that generalize across tasks, modalities, and learning settings, rather than excelling at a single benchmark. This has produced a broad collection of architectures and paradigms, including convolutional neural networks (CNNs), Vision Transformers (ViTs), state-space models, foundation models, and diffusion-based generative models. Despite differing in design and training objectives, these approaches increasingly draw on a common set of principles: representation learning, self-attention, self-supervision, multimodal alignment, and generative modeling. As a result, the boundaries between discriminative, multimodal, and generative paradigms are becoming progressively less distinct. This survey examines that convergence through the lens of representation learning. We introduce a formal framework that classifies architectures by which component of an encoder–decoder pipeline they modify, unifies diverse training objectives as instances of a single alignment functional, and formalizes the locality–globality trade-off through two provable relationships linking a model’s locality, its computational cost, and the depth required to reach a global receptive field. Using this framework, we trace the evolution of vision architectures, from convolutional networks and Vision Transformers through hybrid and state-space designs to multimodal foundation models and modern generative frameworks, critically examining the limitations of each paradigm rather than reporting only their successes and complementing this analysis with a quantitative comparison across representative architectures. We show how discriminative, multimodal, and generative learning are converging around shared representational principles, argue for a unified representation-learning perspective on modern computer vision, and outline open challenges and concrete future directions toward general-purpose visual intelligence, multimodal foundation models, and trustworthy deployment.}
+}
+
+@article{boukhari2026harn,
+  title={H-ARN: A holo-attentive relational network for holistic facial beauty prediction via distribution learning},
+  author={Djamel Eddine Boukhari and Fadi Dornaika and Jinan Charafeddine},
+  journal={International Journal of Multimedia Information Retrieval},
+  volume={15},
+  number={3},
+  pages={20},
+  year={2026},
+  date={2026-06-21},
+  publisher={Springer},
+  issn={2192-662X},
+  doi={https://doi.org/10.1007/s13735-026-00401-2},
+  url={https://doi.org/10.1007/s13735-026-00401-2},
+  keywords={Facial beauty prediction, Distribution learning, Vision transformer, Holistic attention, Aesthetic harmony},
+  abstract={Facial Beauty Prediction (FBP) remains a significant challenge in computer vision, primarily due to the inherent subjectivity of human perception and the difficulty in modeling the holistic harmony of facial features. Existing deep learning models, typically based on Convolutional Neural Networks (CNNs), often regress a deterministic score and struggle to surpass a performance plateau. In this work, we propose the Holo-Attentive Relational Network (H-ARN), a novel architecture designed to overcome these fundamental limitations. H-ARN makes two primary contributions: (1) It pioneers the use of distribution learning by predicting the mean and variance of beauty scores, employing a Gaussian Negative Log-Likelihood loss to robustly model the subjectivity and ambiguity in training data. (2) It introduces a relational self-attention module atop a powerful Vision Transformer (ViT) backbone, explicitly learning the complex, long-range relationships between facial components that define aesthetic harmony. Evaluated on the challenging SCUT-FBP5500 benchmark, our proposed H-ARN achieves a new state-of-the-art Pearson Correlation of 0.9333, significantly outperforming previous methods. The code will be made publicly available upon publication https://github.com/DjameleddineBoukhari/H-ARN.}
+}
+
+@article{abou2026automl,
+  title={Automated machine learning in the era of large language models: a systematic review of green, trustworthy, and human-centered automation (2020–2026)},
+  author={Mohamad Abou Ali and Fadi Dornaika and Hussein Ali and Denis Hamad and Vinh Truong Hoang},
+  journal={Artificial Intelligence Review},
+  volume={59},
+  number={12},
+  pages={257},
+  year={2026},
+  date={2026-07-30},
+  publisher={Springer},
+  issn={0269-2821},
+  doi={https://doi.org/10.1007/s10462-026-11650-2},
+  url={https://doi.org/10.1007/s10462-026-11650-2},
+  keywords={Automated machine learning, Large language models, Energy-efficient AI, Trustworthy AI, Human-in-the-loop, Hyperparameter optimization, Neural architecture search, Interpretability},
+  abstract={Automated Machine Learning (AutoML) has rapidly transformed the landscape of artificial intelligence by democratizing access to sophisticated machine learning models and streamlining complex development workflows. This systematic review, conducted in accordance with the PRISMA 2020 guidelines, comprehensively analyzes the evolution of AutoML from 2020 to early 2026 (final search conducted in early February 2026), with a particular focus on the integration of Large Language Models (LLMs) and the emerging paradigm of Green AutoML. Based on a systematic search of IEEE Xplore, ACM Digital Library, ScienceDirect, arXiv, and Google Scholar, 103 studies meeting all eligibility criteria were included in the qualitative synthesis. We synthesize key architectural shifts, evaluate the impact of LLMs on the AutoML pipeline, and assess the progress toward sustainable and energy-efficient AI solutions. The review also identifies critical research gaps—especially concerning trustworthiness, interpretability, and human-in-the-loop integration—and proposes a strategic roadmap for future research. Our findings highlight a significant transition from traditional Hyperparameter Optimization (HPO) and Neural Architecture Search (NAS) toward LLM-driven generative AutoML systems, alongside a growing imperative for environmentally conscious AI development. This work provides a structured overview for researchers and practitioners, offering a novel taxonomy of LLM-integrated AutoML systems, a comprehensive evaluation of energy-efficiency metrics, and a roadmap for Human-in-the-Loop (HITL) AutoML. Collectively, these contributions support the development of more robust, ethical, and sustainable automated machine learning solutions.}
+}
+
+@article{wang2026composite,
+  title={Composite multi-exit contrastive learning for causal disentangling of deep representations},
+  author={Bin Wang and Fadi Dornaika and Jinan Charafeddine},
+  journal={Engineering Applications of Artificial Intelligence},
+  volume={182},
+  pages={115967},
+  year={2026},
+  date={2026-08-17},
+  publisher={Elsevier},
+  issn={0952-1976},
+  doi={https://doi.org/10.1016/j.engappai.2026.115967},
+  url={https://doi.org/10.1016/j.engappai.2026.115967},
+  keywords={Supervised contrastive learning, Multi-exit networks, Causal disentanglement, Hierarchical feature fusion, Image classification},
+  abstract={Supervised contrastive learning has become a key technique in artificial intelligence systems for image analysis and classification, offering highly discriminative representations from labeled data. However, two critical limitations hinder its practical deployment in engineering applications. First, traditional approaches such as Supervised Contrastive Learning (SupCon) heavily rely on multi-view data augmentation, incurring substantial computational and memory overhead. Second, recent single-view alternatives either neglect explicit feature interactions across multiple network exits or fail to disentangle class-relevant (common) and class-agnostic (style) features through explicit causal constraints. To address these challenges, we propose a Composite Multi-Exit Contrastive Learning framework integrated with causal disentangling (CD-Con). CD-Con jointly exploits three tightly coupled components: (i) a multi-exit architecture for single-view contrastive learning, (ii) a composite sub-network that promotes cross-exit feature interaction through concatenation and hierarchical fusion, and (iii) a causal disentangling loss that explicitly reduces mutual information between common and style features using a contrastive surrogate. Extensive experiments on five benchmark datasets—including CIFAR-10, CIFAR-100, Tiny-ImageNet, CUB200-2011, and Stanford Dogs—demonstrate that CD-Con consistently surpasses state-of-the-art methods, including SupCon, Self-Contrastive Learning (SelfCon), and Common-and-Style Supervised Contrastive Learning (CS-SupCon), with accuracy gains of up to 3.3% on Stanford Dogs. Component-wise ablations, quantitative disentanglement analyses, and training stability evaluations further confirm the effectiveness and reliability of the proposed framework. The single-view multi-exit design and improved robustness to intra-class variation make CD-Con particularly attractive for resource-constrained engineering systems, such as embedded visual inspection and intelligent transportation, where both computational efficiency and robustness to acquisition variations are essential.}
+}
+
+@article{xiao2026enhancing,
+  title={Enhancing semi-supervised multi-view graph convolutional networks via supervised contrastive learning and self-training},
+  author={Huaiyuan Xiao and Fadi Dornaika and Jinan Charafeddine and Jingjun Bi},
+  journal={Knowledge-Based Systems},
+  volume={349},
+  pages={116500},
+  year={2026},
+  date={2026-06-18},
+  publisher={Elsevier},
+  issn={0950-7051},
+  doi={https://doi.org/10.1016/j.knosys.2026.116500},
+  url={https://doi.org/10.1016/j.knosys.2026.116500},
+  keywords={Semi-supervised learning, Supervised contrastive learning, Self-training, Pseudo-labeling, Multi-view graph convolutional networks, Graph construction, Joint loss},
+  abstract={The advent of graph convolutional network (GCN)-based multi-view learning provides a powerful framework for integrating structural information from heterogeneous views, enabling effective modeling of complex multi-view data. However, existing methods often fail to fully exploit the complementary information across views, leading to suboptimal feature representations and limited performance. To address this, we propose MV-SupGCN, a semi-supervised GCN model that integrates several complementary components with clear motivations and mutual reinforcement. First, to better capture discriminative features and improve model generalization, we design a joint loss function that combines Cross-Entropy loss with Supervised Contrastive loss, encouraging the model to simultaneously minimize intra-class variance and maximize inter-class separability in the latent space. Second, recognizing the instability and incompleteness of single graph construction methods, we combine both KNN-based and semi-supervised graph construction approaches on each view, thereby enhancing the robustness of the data structure representation and reducing generalization error. Third, to effectively utilize abundant unlabeled data and enhance semantic alignment across multiple views, we propose a unified framework that integrates contrastive learning in order to enforce consistency among multi-view embeddings and capture meaningful inter-view relationships, together with pseudo-labeling, which provides additional supervision applied to both the cross-entropy and contrastive loss functions to enhance model generalization. Extensive experiments demonstrate that MV-SupGCN consistently surpasses state-of-the-art methods across multiple benchmarks, validating the effectiveness of our integrated approach. 1}
+}
+
+@article{dornaika2026integrated,
+  title={An integrated framework for scalable and inductive graph-based semi-supervised learning with adaptive sample weighting},
+  author={Fadi Dornaika and Zoulfikar Ibrahim and Alireza Bosaghzadeh},
+  journal={Engineering Applications of Artificial Intelligence},
+  volume={181},
+  pages={115696},
+  year={2026},
+  date={2026-07-20},
+  publisher={Elsevier},
+  issn={0952-1976},
+  doi={https://doi.org/10.1016/j.engappai.2026.115696},
+  url={https://doi.org/10.1016/j.engappai.2026.115696},
+  keywords={Graph-based semi-supervised learning, Inductive learning, Scalability, Large-scale datasets, Affinity graph, Label noise},
+  abstract={Many conventional graph-based semi-supervised learning (GSSL) techniques treat all labeled samples uniformly and primarily focus on optimizing graph structures to enhance performance. However, it is essential to recognize that labeled instances vary in their relevance and difficulty, assuming they were unlabeled. Additionally, the reliance on an affinity graph to represent connections between all samples presents a significant challenge for GSSL methods, especially when dealing with large databases. The computational demands become impractical for scalability, making traditional GSSL approaches inadequate for handling such extensive datasets. This paper introduces a novel framework designed to tackle the challenges of semi-supervised learning (SSL) in graph-based models through adaptive sample weighting coupled with an inductive approach. Central to our approach is the integration of adaptive sample weighting, enabling dynamic adjustments to the influence of individual data points based on their significance within the dataset. Our framework is distinguished by its ability to handle both labeled and unlabeled data in an inductive manner, facilitating the prediction of labels for previously unseen samples. By incorporating adaptive sample weighting, our approach prioritizes informative samples while minimizing the impact of noisy or irrelevant data, enhancing the robustness and accuracy of SSL models. Through rigorous experimentation and validation on three large-scale databases, we demonstrate the computational efficiency, scalability, effectiveness, and superiority of our approach compared to existing methods, paving the way for its application across various domains and real-world scenarios.}
+}
+
+@article{abou2026edge,
+  title={Edge artificial intelligence: Past advances, current paradigms, and emerging horizons},
+  author={Mohamad Abou Ali and Fadi Dornaika and Jinan Charafeddine},
+  journal={Engineering Applications of Artificial Intelligence},
+  volume={181},
+  pages={115635},
+  year={2026},
+  date={2026-07-20},
+  publisher={Elsevier},
+  issn={0952-1976},
+  doi={https://doi.org/10.1016/j.engappai.2026.115635},
+  url={https://doi.org/10.1016/j.engappai.2026.115635},
+  keywords={Edge AI, TinyML, Federated learning, Model quantization, Edge deployment, Latency reduction, Data privacy, Cloud-edge collaboration},
+  abstract={Edge Artificial Intelligence (Edge AI) represents a transformative computing paradigm that processes data locally on devices or nearby servers, enabling real-time analytics, enhanced privacy preservation, and optimized bandwidth utilization. This review examines the evolution of Edge AI from foundational distributed computing technologies to modern implementations including Tiny Machine Learning (TinyML) and Federated Learning. We present a unified multi-dimensional taxonomy integrating deployment architectures, processing capabilities, application domains, and hardware platforms. Our synthesis of 141 studies demonstrates that model quantization reduces energy consumption by 3–5× while edge deployment decreases application latency by over 90% in smart city scenarios and reduces data breach risks by 70% in healthcare applications. The analysis identifies significant challenges in resource constraints, security vulnerabilities, and model management complexities. Emerging research directions encompass next-generation hardware accelerators, edge–cloud collaborative architectures, and trustworthy AI frameworks. This review serves as a definitive resource for researchers and practitioners, highlighting Edge AI’s potential to reshape intelligent systems across healthcare monitoring, industrial automation, autonomous vehicles, and smart city infrastructure through enhanced responsiveness, privacy preservation, and operational efficiency.}
+}
+
+@article{baradaaji2026dyglam,
+  title={A Dynamic Graph and Soft-Label-Driven Auto-Weighting Framework for Semi-Supervised Subspace Modeling (DyGLaM)},
+  author={Abdullah Baradaaji and Fadi Dornaika},
+  journal={Big Data and Cognitive Computing},
+  volume={10},
+  number={6},
+  pages={180},
+  year={2026},
+  date={2026-06-01},
+  publisher={MDPI},
+  issn={2504-2289},
+  doi={https://doi.org/10.3390/bdcc10060180},
+  url={https://doi.org/10.3390/bdcc10060180},
+  keywords={Semi-supervised learning, Subspace learning, Graph learning, Dynamic graph structure, Soft labels, Joint optimization},
+  abstract={The manual annotation of images remains a major challenge in building robust classifiers, especially in the Big Data era where labeled data are limited. Graph-based semi-supervised learning (SSL) provides an effective solution by leveraging both labeled and unlabeled data. In this paper, we propose a novel graph-based SSL framework that integrates labeled samples with abundant unlabeled data through an adaptive graph structure. The proposed method jointly learns three components: an auto-weighted low-rank graph, soft labels for unlabeled data, and a discriminative latent subspace. By incorporating soft labels into the subspace learning process, the model enforces consistency between the graph structure and the data manifold. This leads to improved discriminative representation. Unlike traditional approaches that treat these components separately, our method optimizes them jointly within a unified framework. Experimental results on multiple benchmark datasets demonstrate the effectiveness of the proposed approach, achieving superior performance under different labeling conditions.}
+}
+
+@article{constantin2026heterogeneous,
+  title={Heterogeneous Regularization for Fast Rendering Using Deep Spike Neural Network},
+  author={Joseph Constantin and Ibtissam Constantin and Fadi Dornaika and Vinh Truong Hoang},
+  journal={Vietnam Journal of Computer Science},
+  volume={13},
+  number={01},
+  pages={1--28},
+  year={2026},
+  date={2026-02-01},
+  publisher={World Scientific},
+  issn={2196-8896},
+  doi={https://doi.org/10.1142/s2196888824400049},
+  url={https://doi.org/10.1142/s2196888824400049},
+  keywords={Deep spiking neural networks, Fast rendering, Noise detection, Stopping rules, Label propagation, Global illumination, Neuromorphic hardware},
+  abstract={A Deep Spiking Neural Network (DSNN) with Heterogeneous Regularization learning technique is proposed to build a more biologically plausible approach that evaluates the amount of noise and finds a stopping criterion for fast realistic illumination. Our contribution is to introduce a model that improves the label propagation of DSNN and is more efficient on neuromorphic hardware than a corresponding Artificial Neural Network. More specifically, we develop a biological neural model with a heterogeneous regularization technique that works similarly to a human brain and can detect noise using deep spikes without relying on mathematical metrics to extract noise features. The objective function of the proposed DSNN consists of a supervised term and an unsupervised term. The supervised term enforces the matching term between the predicted labels and the known labels. The unsupervised term enforces the smoothness of the predicted labels of the entire data samples. By learning a DSNN with the proposed objective function, we are able to develop a more powerful learning algorithm. Experiments were conducted using scenes with Global Illumination and various image distortions. The proposed model was also compared with the human visual system and other state-of-the-art models. The results show better performance and advantages in terms of efficiency, an increasingly biologically plausible network, and ease of implementation in Neuromorphic Hardware.}
+}
+
+@article{rahmani2026drowsiness,
+  title={A Semi-Supervised Neural Framework for Real-Time Drowsiness Detection Using Facial Cues},
+  author={Chahrazad Rahmani and Azeddine Benlamoudi and Yazid Bounab and Salah Eddine Bekhouche and Djamel Samai and Fadi Dornaika and Abdel Taleb and Samir Brahim Belhaouari},
+  journal={IEEE Access},
+  volume={14},
+  pages={12816--12836},
+  year={2026},
+  date={2026-01-01},
+  publisher={IEEE},
+  issn={2169-3536},
+  doi={https://doi.org/10.1109/access.2026.3656468},
+  url={https://doi.org/10.1109/access.2026.3656468},
+  keywords={Drowsiness detection, Driver fatigue, Semi-supervised learning, Pseudo-labeling, Swin Transformer, YOLOv8, Real-time detection},
+  abstract={Driver fatigue significantly contributes to road accidents and fatalities, particularly during late-night or early-morning travel due to lack of sleep. Fatigue impairs attention and delays reaction times, increasing accident risk. The American Automobile Association estimates that drowsy driving leads to over 320,000 accidents annually, causing approximately 6,400 fatal collisions. Building effective drowsiness detection systems has therefore become a paramount need. This paper introduces a novel neural solution for drowsiness detection from the driver’s face using a semi-supervised learning technique. The framework integrates YOLOv8 for accurate face detection and the Swin Transformer to extract subtle fatigue cues using hierarchical attention. An adaptive pseudo-labeling strategy with dynamic confidence thresholding reliably expands the training set, directly improving model robustness. Comprehensive evaluation on the NTHU-DDD, YawDD, and UTA-RLDD datasets demonstrates superior performance, achieving accuracies of 99.99%, 99.34%, and 95.94%, respectively, while maintaining a run-time processing speed of 52.12 frames per second (FPS) . The proposed approach outperforms state-of-the-art methods. Ablation studies confirm the effectiveness of both the Swin Transformer backbone and the semi-supervised learning components.}
+}
+
+@article{xiao2027multiview,
+  title={Multi-View Contrastive Graph Convolutional Networks with Adaptive Fusion for Semi-Supervised Classification},
+  author={Huaiyuan Xiao and Fadi Dornaika and Jingjun Bi and Denis Hamad and Vinh Truong Hoang},
+  journal={Pattern Recognition},
+  volume={183},
+  pages={115211},
+  year={2027},
+  date={2027-03-01},
+  publisher={Elsevier},
+  issn={0031-3203},
+  doi={https://doi.org/10.1016/j.patcog.2026.115211},
+  url={https://doi.org/10.1016/j.patcog.2026.115211},
+  keywords={Multi-view learning, Graph convolutional networks, Contrastive learning, Adaptive fusion, Pseudo-labeling, Semi-supervised classification}
+}
+
+@article{bi2027selftaught,
+  title={Self-taught graph-based semi-supervised learning for multi-view image data},
+  author={Jingjun Bi and Fadi Dornaika and Huaiyuan Xiao and Guowen Peng and C. Pei},
+  journal={Pattern Recognition},
+  volume={183},
+  pages={114731},
+  year={2027},
+  date={2027-03-01},
+  publisher={Elsevier},
+  issn={0031-3203},
+  doi={https://doi.org/10.1016/j.patcog.2026.114731},
+  url={https://doi.org/10.1016/j.patcog.2026.114731},
+  keywords={Graph-based semi-supervised learning, Pseudo-labeling, Graph convolutional networks, Label alignment, Dice loss, Multi-view learning, Label noise robustness},
+  abstract={In recent years, graph-based semi-supervised learning and pseudo-labeling have attracted significant attention for their effectiveness in addressing the challenges of expensive and time-consuming data annotations. Pseudo-labeling improves model training by using predictions from unlabeled data, while graph-based methods excel with graph-structured data. However, the absence of explicit graph structures in image data and the complexities of multi-view features pose considerable challenges. This paper introduces the Self-taught Graph-based Semi-supervised Learning for Multi-view Data (SGSLM), a novel approach that combines linear feature transformation and multi-view graph fusion within a Graph Convolutional Network (GCN) framework. Our method dynamically integrates pseudo-labels into the GCN’s loss function, allowing the model to leverage pseudo-labeling benefits for multi-view data classification. This adaptive pseudo-label loss mechanism offers several advantages: (i) it integrates seamlessly into the existing framework without requiring extra iterations or models; (ii) all predictions are considered pseudo-labels, with weights adjusted based on confidence levels, eliminating the need for threshold settings; and (iii) it reduces the impact of misleading predictions during early training phases, minimizing the risk of negative influences on the model. Additionally, our model includes a Dice loss for label alignment and an unsupervised smoothing loss, which together enhance overall performance. The entire framework is implemented within a single lightweight GCN framework, optimizing both time and space efficiency. Experimental results demonstrate its effectiveness compared to state-of-the-art methods. 1}
+}
+
+@article{wang2027three,
+  title={Three-branch supervised contrastive learning with cross-time memory and Mises-Fisher regularization},
+  author={Bin Wang and Fadi Dornaika},
+  journal={Expert Systems with Applications},
+  volume={333},
+  pages={134129},
+  year={2027},
+  date={2027-01-01},
+  publisher={Elsevier},
+  issn={0957-4174},
+  doi={https://doi.org/10.1016/j.eswa.2026.134129},
+  url={https://doi.org/10.1016/j.eswa.2026.134129},
+  keywords={Supervised contrastive learning, Feature decoupling, Cross-time memory, Mises-Fisher regularization, Ensemble learning},
+  abstract={Supervised Contrastive Learning (SupCon) has recently demonstrated significant effectiveness by explicitly leveraging label information to improve feature discriminability. However, existing SupCon methods generally require large mini-batch sizes to obtain sufficient negative samples, resulting in substantial computational and memory overhead. Recent multi-branch frameworks, such as Self-Con, partially alleviate this issue but suffer from limited cross-branch interactions and redundant representations. Meanwhile, recent approaches such as CS-SupCon partially mitigate intra-class variations through deep feature decoupling but remain constrained by heavy reliance on multi-view data augmentation and insufficient compactness of intra-class features. To address these limitations, we propose a novel three-branch supervised contrastive learning framework called Cross-branch and Cross-time Memory Bank with t-vMF similarity (BvMF). BvMF uniformly caches historical features from multiple network branches, significantly enriching contrastive pairs without enlarging the batch size. Additionally, BvMF introduces t-von Mises–Fisher (t-vMF) similarity to impose compact angular constraints, effectively enhancing intra-class consistency. Extensive experiments conducted on benchmark datasets demonstrate that BvMF consistently outperforms state-of-the-art methods, including SupCon, Self-Con, and CS-SupCon. Notably, on the Stanford Dogs dataset, BvMF achieves a remarkable accuracy improvement of 3.1% over Self-Con with the ResNet-18 backbone. When deploying only the backbone branch at inference time, BvMF incurs no additional computational cost compared to single-branch methods, while the optional ensemble mode provides further accuracy gains at moderate overhead. We further demonstrate through matched-resource comparisons that the improvements stem from the principled integration of t -vMF similarity and the cross-branch memory mechanism, rather than from a mere enlargement of the contrastive sample pool.}
+}
+
+@inproceedings{abou2026patientwise,
+  title={A Patient-Wise Residual CNN Framework for Multi-Label ECG Classification with Explainable Predictions},
+  author={Mohamad Abou Ali and Sana Yassine and Wael Mozahem and Fadi Dornaika and Ali Cherry and Lara Hamawy and Mohamad Hajj-Hassan and Abdallah Kassem},
+  booktitle={2026 IEEE International Conference on Intelligent Computing and Next-Generation Technologies (ICONET)},
+  pages={1--5},
+  year={2026},
+  date={2026-10-01},
+  publisher={IEEE},
+  doi={https://doi.org/10.1109/iconet71383.2026.11794598},
+  url={https://doi.org/10.1109/iconet71383.2026.11794598},
+  keywords={Residual CNN, Multi-label ECG classification, Explainable AI, Grad-CAM, Cost-sensitive learning, Class imbalance, Patient-wise evaluation, PTB-XL},
+  abstract={Automated electrocardiogram (ECG) interpretation can benefit from deep learning, but reliable evaluation is difficult when multiple diagnostic labels coexist and recordings from the same patient are distributed across data partitions. This paper presents a focused conference study of a residual one-dimensional convolutional neural network for patient-wise multi-label ECG classification on PTB-XL. The model operates directly on preprocessed 12-lead signals and combines residual feature extraction with cost-sensitive learning to address class imbalance. Three independently trained models are averaged at inference, and class-specific decision thresholds are optimized on the validation set rather than fixed at 0.5. The resulting system achieves a macro F1-score of 0.7406, macro AUROC of 0.9278, MCC of 0.7014, and Hamming loss of 0.1111 on an independent patient-disjoint test set. An ablation study shows that residual learning provides the largest individual improvement, while weighted loss, ensemble prediction, and threshold optimization provide additional gains. A compact Grad-CAM analysis further illustrates that the network can highlight diagnostically relevant ECG regions. The conference paper deliberately concentrates on the classification methodology and its empirical behavior; the broader multi-method explainability validation and trustworthiness analysis are reserved for the associated journal study.}
+}
+
+@inproceedings{wang2026sigconmb,
+  title={Sigmoid Supervised Contrastive Learning with Memory Bank for Feature Disentanglement},
+  author={Bin Wang and Fadi Dornaika and Vinh Truong Hoang and Viet-Tuan Le},
+  booktitle={Pattern Recognition (ICPR 2026)},
+  series={Lecture Notes in Computer Science},
+  pages={389--403},
+  year={2026},
+  date={2026-08-03},
+  publisher={Springer},
+  doi={https://doi.org/10.1007/978-3-032-31452-9_26},
+  url={https://doi.org/10.1007/978-3-032-31452-9_26},
+  keywords={Supervised contrastive learning, Memory bank, Feature disentanglement, Fine-grained image classification, Visual recognition}
+}
+
+@inproceedings{baradaaji2026rdsf,
+  title={Robust Dynamic Graph and Soft-Label Fusion for Semi-Supervised Learning (RDSF-SSL)},
+  author={Abdullah Baradaaji and Fadi Dornaika and Taha Houda and Jihad Mohamad Al Jaam},
+  booktitle={2026 International Conference on Artificial Intelligence, Systems, and Emerging Technologies (ICAISET)},
+  pages={1--8},
+  year={2026},
+  date={2026-04-21},
+  publisher={IEEE},
+  doi={https://doi.org/10.1109/icaiset66439.2026.11541504},
+  url={https://doi.org/10.1109/icaiset66439.2026.11541504},
+  keywords={Semi-supervised learning, Dynamic graph learning, Soft-label fusion, Subspace learning, Image classification, Label noise robustness},
+  abstract={Semi-supervised learning is an effective solution for image classification problems where only a small portion of the training data is labeled. Among existing approaches, graph-based methods are particularly attractive because they can exploit the geometric structure of both labeled and unlabeled samples. However, many existing models rely on fixed similarity graphs, which may be sensitive to noise and may not accurately reflect the evolving relationships revealed during learning. In this paper, we propose RDSF-SSL, a dynamic graph and soft-label auto-weighting framework for semi-supervised subspace learning. The proposed method jointly estimates a discriminative latent subspace, soft labels for unlabeled samples, and an adaptive graph structure within a unified optimization framework. In addition, it introduces an auto-weighted fusion mechanism that combines a data graph and a label graph to regularize both label smoothness and projected-data smoothness. A low-rank constraint is further imposed on the learned graph to improve robustness. Experiments conducted on five benchmark image datasets show that RDSF-SSL achieves competitive and often superior recognition performance compared with several state-of-the-art semi-supervised methods, especially when the number of labeled samples per class is very limited. These results demonstrate the effectiveness of dynamically coupling graph learning, soft-label estimation, and subspace modeling for robust semi-supervised image classification.}
+}
+
+@inproceedings{kejani2026satml,
+  title={Homophily-aware Supervised Contrastive Counterfactual Augmented Fair Graph Neural Network},
+  author={Mahdi Tavassoli Kejani and Fadi Dornaika and Charlotte Laclau and Jean-Michel Loubes},
+  booktitle={2026 IEEE Conference on Secure and Trustworthy Machine Learning (SaTML)},
+  pages={39--53},
+  year={2026},
+  date={2026-03-01},
+  publisher={IEEE},
+  doi={https://doi.org/10.1109/satml68715.2026.00011},
+  url={https://doi.org/10.1109/satml68715.2026.00011},
+  keywords={Graph neural networks, Fairness, Homophily, Supervised contrastive learning, Sensitive attributes, Environmental loss, Two-stage training, Node classification},
+  abstract={In recent years, Graph Neural Networks (GNNs) have achieved remarkable success in tasks such as node classification, link prediction, and graph representation learning. However, they remain susceptible to biases that can arise not only from node attributes but also from the graph structure itself. Addressing fairness in GNNs has therefore emerged as a critical research challenge. In this work, we propose a novel model for training fairness-aware GNNs by improving the counterfactual augmented fair graph neural network framework (CAF). Specifically, our approach introduces a two-phase training strategy: in the first phase, we edit the graph to increase homophily ratio with respect to class labels while reducing homophily ratio with respect to sensitive attribute labels; in the second phase, we integrate a modified supervised contrastive loss and environmental loss into the optimization process, enabling the model to jointly improve predictive performance and fairness. Experiments on five real-world datasets demonstrate that our model outperforms CAF and several state-of-the-art graph-based learning methods in both classification accuracy and fairness metrics.}
+}
+
+@inbook{abou2026aidriven,
+  title={AI-Driven Peripheral Blood Smear Analysis Using YOLOv11 for Infectious Disease and Pandemic Management},
+  author={Mohamad Abou Ali and Abdallah Kassem and Fadi Dornaika and Jinan Charafeddine and Hawraa Hotiet},
+  booktitle={AI for Epidemic Preparedness},
+  pages={181--204},
+  year={2026},
+  date={2026-10-06},
+  publisher={Springer},
+  isbn={978-3-032-30647-0},
+  doi={https://doi.org/10.1007/978-3-032-30647-0_5},
+  url={https://doi.org/10.1007/978-3-032-30647-0_5},
+  keywords={YOLOv11, Blood cell detection, Blood cell classification, Automated microscopy, Infectious disease diagnosis, COVID-19, Hematologic disorders, Resource-limited settings},
+  abstract={Global pandemics like COVID-19 highlight the urgent need for fast, accurate, and scalable diagnostic tools to support both individual care and public health monitoring. Peripheral blood smear (PBS) analysis remains essential for diagnosing various hematologic and infectious diseases, but manual microscopy is time-consuming, labor-intensive, and prone to observer variability—limitations that are especially problematic during outbreaks. This chapter introduces an AI-driven approach using the You Only Look Once version 11 (YOLOv11) deep learning algorithm to automate the detection and classification of 11 blood cell types in PBS images. By combining YOLOv11 with high-resolution imaging, the system achieves precise, real-time results with high accuracy and recall. Our results demonstrate that the YOLOv11 model can achieve a mean Average Precision (mAP50-95) of up to 0.87 in the simultaneous detection and classification of 12 hematologic cell types, showcasing its high diagnostic potential. We discuss the potential of this method to enhance diagnostic speed and reliability, especially in low-resource settings where access to expert analysis is limited. In addition to improving patient-level diagnosis, the tool may aid in epidemic surveillance and response. Finally, we address key implementation challenges and ethical considerations, such as algorithmic bias and the handling of sensitive patient data.}
+}
