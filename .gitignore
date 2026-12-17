@@ -8,3 +8,4 @@ assets/jsconfig.json
 .DS_Store
 .hugo_build.lock
 go.sum
+layouts/
