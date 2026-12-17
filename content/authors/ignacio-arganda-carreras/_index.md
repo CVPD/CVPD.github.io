@@ -80,14 +80,14 @@ His research focuses on **computer vision, image processing, and deep learning, 
 
 Since 2015, he has supervised over **25 Master's theses and four PhD dissertations**. He is currently supervising:
 
-- **[Lenka Backová](https://cvpd.github.io/author/lenka-backova/)** (PhD, full-time): *Deep Learning-Based Image Analysis and Cell Behavior Prediction of Multicellular Biological Systems* (defense expected in spring 2026).
 - **[Aitor González-Marfil](https://cvpd.github.io/author/aitor-gonzalez-marfil)** (PhD, full-time): *Deep Self-Supervised Learning Methods for Biomedical Image Analysis* (defense expected in 2026).
 - **[Francisco Javier Iriarte](https://cvpd.github.io/author/francisco-javier-iriarte/)** (PhD, part-time): *A Microservice-Based Approach for Efficient and Explainable AI Sensing on Multi-Sensor Robots* (defense expected in 2027).
-- **Gloria Vázquez Sebrango** (PhD, full-time): *AI for Atraumatic Reversibility of Implant Treatments* (defense expected in 2026).
-- **[Aitor Iglesias](https://cvpd.github.io/author/aitor-iglesias/)** (PhD, part-time): *LiDAR-based perception for reliable Automated Driving functions* (defense expected in 2028).
+- **Gloria Vázquez Sebrango** (PhD, full-time): *AI for Atraumatic Reversibility of Implant Treatments* (defense expected in 2027).
+- **[Aitor Iglesias](https://cvpd.github.io/author/aitor-iglesias/)** (industrial PhD, part-time): *LiDAR-based perception for reliable Automated Driving functions* (defense expected in 2028).
 - **[Itsaso Vitoria](https://cvpd.github.io/author/itsaso-vitoria/)** (PhD, part-time): Application of Foundation Models for Biomedical Images (defense expected in 2030).
+- **[Fatemeh Keneshlou](https://cvpd.github.io/author/fatemeh-keneshlou)** (PhD, full-time): Scalable and Generalized Deep Learning for Biomage Analysis (defense expected in 2030).
 
-A **corresponding member of [Jakiunde, the Basque Academy of Sciences, Arts and Letters](https://www.jakiunde.eus/en/)** from 2016 to 2026, Dr. Arganda-Carreras is also active in science communication, participating in local outreach programs on radio and television (*Lau Haizetara*[^1], *La Mecánica del Caracol*[^2]<sup>,</sup>[^3], *Faktoria*[^4], *Norteko Ferrokarrilla*[^5], and *Teknopolis*[^6]).
+A **young corresponding member of [Jakiunde, the Basque Academy of Sciences, Arts and Letters](https://www.jakiunde.eus/en/)** from 2016 to 2026, and **[corresponding member](https://www.jakiunde.eus/en/member/arganda-carreras-ignacio)** since 2026, Dr. Arganda-Carreras is also active in science communication, participating in local outreach programs on radio and television (*Lau Haizetara*[^1], *La Mecánica del Caracol*[^2]<sup>,</sup>[^3], *Faktoria*[^4], *Norteko Ferrokarrilla*[^5], and *Teknopolis*[^6]).
 
 
 In recognition of his research impact, Dr. Arganda-Carreras has been included in Stanford University's **[Ranking of the World Scientists: World's Top 2% Scientists](https://elsevier.digitalcommonsdata.com/datasets/btchxktzyw/8)** since 2022, which highlights influential scientists based on the citation impact of their publications.
